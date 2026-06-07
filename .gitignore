@@ -1,0 +1,4 @@
+*.vcd
+*.out
+*_sim
+a.out
