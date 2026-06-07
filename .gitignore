@@ -2,3 +2,5 @@
 *.out
 *_sim
 a.out
+build_address
+waves/
